@@ -15,7 +15,7 @@ I tested it on a fresh Ubuntu 24.04 system container: auth checks, the HTTPS red
 
 It's a short read, and the example app is about 100 lines, so you can swap in your own agent.
 
-Repo: [GITHUB LINK]
+Repo: https://github.com/Nels28/self-hosting-ai-agent-vps
 
 If you self-host agents, what's the first thing you lock down? I'd love to hear what I missed.
 
