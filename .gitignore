@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+backups/
+*.db
+*.db-wal
+*.db-shm

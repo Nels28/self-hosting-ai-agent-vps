@@ -1,0 +1,26 @@
+{
+	# Optional: Let's Encrypt sends expiry warnings here. Hard-code it. An empty
+	# env var would make this line invalid.
+	# email you@example.com
+
+	# Testing a new domain? Uncomment this so you don't burn Let's Encrypt rate limits:
+	# acme_ca https://acme-staging-v02.api.letsencrypt.org/directory
+}
+
+{$DOMAIN} {
+	encode zstd gzip
+
+	# "app" is the compose service name. Docker's internal DNS resolves it.
+	reverse_proxy app:3000
+
+	request_body {
+		max_size 64KB
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+		-Server
+	}
+}
