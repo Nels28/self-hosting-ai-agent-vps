@@ -83,7 +83,7 @@ Honest note: the `docker` group is root-equivalent. On a one-admin box I accept 
 ## 4. The stack
 
 ~~~bash
-git clone <this repo's URL> agent && cd agent
+git clone https://github.com/Nels28/self-hosting-ai-agent-vps.git agent && cd agent
 ~~~
 
 Why Caddy and not nginx plus certbot? Fewer moving parts. One small file, certificates handled for you, and renewals that don't depend on a cron job you forgot about. Not a religion, it's just less to maintain on a box I want to forget about.
